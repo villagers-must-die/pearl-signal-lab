@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "vmdiepearlsignallab:singal_relay",
+    "vmdiepearlsignallab:singal_relay_enhanced",
+    "vmdiepearlsignallab:singal_miner",
+    "vmdiepearlsignallab:singal_generate",
+    "vmdiepearlsignallab:singal_generate_extend",
+    "vmdiepearlsignallab:coupling_conduit_i",
+    "vmdiepearlsignallab:coupling_conduit_l"
+  ]
+}

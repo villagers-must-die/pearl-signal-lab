@@ -1,0 +1,56 @@
+Pearl Signal Lab — Art Assets License
+珍珠信号机 — 美术资源许可
+
+Copyright (c) 2026 Amanitabot (villagers must die). All Rights Reserved.
+
+====================================================================
+COVERED FILES / 适用范围
+====================================================================
+
+Everything under:
+
+  src/main/resources/assets/vmdiepearlsignallab/textures/**
+  src/main/resources/assets/vmdiepearlsignallab/models/**
+  src/main/resources/assets/vmdiepearlsignallab/blockstates/**
+  src/main/resources/assets/vmdiepearlsignallab/lang/**
+
+i.e. every texture (.png), block and item model (.json), blockstate (.json)
+and translation file of this mod.
+
+以上路径下的全部贴图、方块/物品模型、方块状态与语言文件。
+
+====================================================================
+YOU MAY / 允许
+====================================================================
+
+1. Include this mod, unmodified, in modpacks and redistribute it together
+   with such modpacks, as long as the mod is not the primary content and no
+   fee is charged for the mod itself.
+   以**未经修改**的官方发行版形式，将本模组随整合包一同分发。
+
+2. Use screenshots and videos of the mod for showcasing, reviews or guides.
+   使用游戏内截图与录像做展示、评测或教程。
+
+====================================================================
+YOU MAY NOT / 禁止
+====================================================================
+
+1. Copy, extract or reuse any texture or model in your own project
+   (including forks, resource packs, or other mods), with or without
+   modification.
+   复制、提取或复用任何贴图与模型，无论是否修改。
+
+2. Redistribute a modified version of this mod that contains these assets.
+   分发含有这些美术资源的修改版模组。
+
+3. Sell the assets, or include them in any paid product, without written
+   permission.
+   未经书面许可，出售这些资源或将其用于付费产品。
+
+====================================================================
+The Java source code is licensed separately under the MIT License; see the
+LICENSE file. Forking the code is allowed, but a fork must remove or replace
+all assets covered by this file.
+
+Java 源代码另有 MIT 许可（见 LICENSE）。允许 fork 代码，但 fork 必须移除或
+替换本文件所覆盖的全部美术资源。

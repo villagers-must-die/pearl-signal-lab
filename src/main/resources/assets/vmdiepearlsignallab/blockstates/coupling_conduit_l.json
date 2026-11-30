@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "corner=north_east": {
+      "model": "vmdiepearlsignallab:block/pipe_corner",
+      "y": 0
+    },
+    "corner=east_south": {
+      "model": "vmdiepearlsignallab:block/pipe_corner",
+      "y": 90
+    },
+    "corner=south_west": {
+      "model": "vmdiepearlsignallab:block/pipe_corner",
+      "y": 180
+    },
+    "corner=west_north": {
+      "model": "vmdiepearlsignallab:block/pipe_corner",
+      "y": 270
+    }
+  }
+}

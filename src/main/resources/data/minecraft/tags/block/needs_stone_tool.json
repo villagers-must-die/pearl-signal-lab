@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "vmdiepearlsignallab:coupling_conduit_i",
+    "vmdiepearlsignallab:coupling_conduit_l"
+  ]
+}

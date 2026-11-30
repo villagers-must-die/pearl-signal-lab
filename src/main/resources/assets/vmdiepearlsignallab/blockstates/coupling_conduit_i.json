@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "vmdiepearlsignallab:block/pipe_straight",
+      "y": 90
+    },
+    "axis=z": {
+      "model": "vmdiepearlsignallab:block/pipe_straight"
+    }
+  }
+}

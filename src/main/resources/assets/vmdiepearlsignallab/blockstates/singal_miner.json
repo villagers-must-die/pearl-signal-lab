@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "closed=true,open=false": {
+      "model": "vmdiepearlsignallab:block/signal_miner_closed"
+    },
+    "closed=false,open=false": {
+      "model": "vmdiepearlsignallab:block/signal_miner_closed"
+    },
+    "closed=true,open=true": {
+      "model": "vmdiepearlsignallab:block/signal_miner_open"
+    },
+    "closed=false,open=true": {
+      "model": "vmdiepearlsignallab:block/signal_miner_open"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "particle": "vmdiepearlsignallab:block/send_side",
+    "top": "vmdiepearlsignallab:block/send_top",
+    "top_hollow": "vmdiepearlsignallab:block/send_top_hollow",
+    "side": "vmdiepearlsignallab:block/send_side",
+    "bottom": "vmdiepearlsignallab:block/send_bottom"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 15, 16],
+      "faces": {
+        "down": { "texture": "#bottom", "cullface": "down" },
+        "up": { "texture": "#top_hollow" },
+        "north": { "texture": "#side", "cullface": "north" },
+        "south": { "texture": "#side", "cullface": "south" },
+        "west": { "texture": "#side", "cullface": "west" },
+        "east": { "texture": "#side", "cullface": "east" }
+      }
+    },
+    {
+      "from": [3, 14, 3],
+      "to": [13, 15, 13],
+      "faces": {
+        "up": { "texture": "#top" },
+        "north": { "texture": "#side" },
+        "south": { "texture": "#side" },
+        "west": { "texture": "#side" },
+        "east": { "texture": "#side" }
+      }
+    }
+  ]
+}

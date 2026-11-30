@@ -1,0 +1,73 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "particle": "vmdiepearlsignallab:block/side",
+    "port": "vmdiepearlsignallab:block/port",
+    "side": "vmdiepearlsignallab:block/side",
+    "corner_top": "vmdiepearlsignallab:block/corner_top",
+    "corner_bottom": "vmdiepearlsignallab:block/corner_bottom"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        3,
+        0
+      ],
+      "to": [
+        11,
+        10,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#port"
+        },
+        "east": {
+          "texture": "#side"
+        },
+        "south": {
+          "texture": "#side"
+        },
+        "west": {
+          "texture": "#side"
+        },
+        "up": {
+          "texture": "#corner_top"
+        },
+        "down": {
+          "texture": "#corner_bottom"
+        }
+      }
+    },
+    {
+      "from": [
+        11,
+        3,
+        5
+      ],
+      "to": [
+        16,
+        10,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#side"
+        },
+        "east": {
+          "texture": "#port"
+        },
+        "south": {
+          "texture": "#side"
+        },
+        "up": {
+          "texture": "#corner_top"
+        },
+        "down": {
+          "texture": "#corner_bottom"
+        }
+      }
+    }
+  ]
+}

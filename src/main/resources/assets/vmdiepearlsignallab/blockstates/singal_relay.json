@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "standby=true,light=false": {
+      "model": "vmdiepearlsignallab:block/signal_relay_standby"
+    },
+    "standby=false,light=false": {
+      "model": "vmdiepearlsignallab:block/signal_relay_standby"
+    },
+    "standby=true,light=true": {
+      "model": "vmdiepearlsignallab:block/signal_relay_light"
+    },
+    "standby=false,light=true": {
+      "model": "vmdiepearlsignallab:block/signal_relay_light"
+    }
+  }
+}

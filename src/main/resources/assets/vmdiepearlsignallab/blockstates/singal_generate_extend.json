@@ -1,0 +1,9 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "vmdiepearlsignallab:block/signal_emitter_enhanced"
+      }
+    }
+  ]
+}
